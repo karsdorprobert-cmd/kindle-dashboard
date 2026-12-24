@@ -108,7 +108,7 @@ def teken(data, demo):
         d.text((x, 1340), nl(v), font=font(64, True), fill=0)
     if demo:
         d.text((W//2, 610), "VOORBEELDDATA", font=font(32, True), fill=0, anchor="mm")
-    img.save("dash.png")
+    img.resize((600, 800), Image.LANCZOS).save("dash.png")  # Kindle 7
 
 if __name__ == "__main__":
     demo = "--demo" in sys.argv
